@@ -6,3 +6,7 @@
 2. A wechat account
 3. wechaty token (🆓 first free for 7 days, 💰then 200￥/month)
 4. Some others API token/key (✨ all can be free)
+
+# 🇶🇦 
+
+Any problem, you can publish an issue or tell me by email `yizhihang@foxmail.com`.
