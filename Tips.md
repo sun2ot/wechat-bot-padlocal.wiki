@@ -1,1 +1,0 @@
-💡 See the page navigation bar on the right side of the page? Follow the above guidelines and you can successfully run the project!
