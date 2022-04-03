@@ -1,6 +1,8 @@
 :tada:Welcome to the wechat-bot-padlocal wiki! Here I will tell you how to use `wechat-bot-padlocal`.
 
-# You need
+# You need an computer 💻💻💻 first!
+
+Then, you also need the following four items
 
 1. Node.js
 2. A wechat account
@@ -9,4 +11,4 @@
 
 # 🇶🇦 
 
-Any problem, you can publish an issue or tell me by email `yizhihang@foxmail.com`.
+Any problem, you can publish an issue or tell me by email `hilbert.yi@qq.com`.
