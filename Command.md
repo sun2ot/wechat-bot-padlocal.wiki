@@ -33,11 +33,11 @@ xxx
 - The `area 2` needs instruction and text which should be operated. You can use it following the example in brackets.
 - The `area 3` is `master function list`. Only the master of the wechat bot:godmode: can use them. The way to use is also like the example in brackets.
 
-# 💡2 Tips
+# 2 Tips 💡
 
 Most instructions have the example in brackets of the function list. So here will explain some :boom:complex instructions in detail.
 
-## 🗺️2.1 Password book(密码簿)
+## 2.1 Password book(密码簿)🗺️
 
 This function can map a piece of text content to a keyword. You can use it for recording some complex passwords, shopping praise on Taobao or Jingdong, and so on. Use below instruction to add one record to the password book.
 
@@ -59,7 +59,7 @@ get key Secret-key Initialization-vector
 
 > Since `aes-128-cbc` is used, the key and initialization vector are both 16 characters. You can also generate them randomly, but be sure to remember them
 
-## ⏲️2.2 Timing message(定时消息)
+## 2.2 Timing message(定时消息)⏲️
 
 As the name suggests, this function can send a specified message at a specified time node. Use below instruction:
 
